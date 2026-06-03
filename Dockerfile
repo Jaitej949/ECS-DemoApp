@@ -8,7 +8,6 @@ RUN pip install gunicorn
 
 COPY . .
 
-EXPOSE 6000
+EXPOSE 8080
 
-# Use gunicorn instead of Flask dev server
-CMD ["gunicorn", "--bind", "0.0.0.0:6000", "--workers", "2", "app:app"]
+CMD ["gunicorn", "--bind", "0.0.0.0:8080", "--workers", "2", "app:app"]
